@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --charcoal: #1a1d20;
+  --charcoal-mid: #22262b;
+  --charcoal-light: #2c3138;
+  --copper: #c8a96e;
+  --copper-dim: #a08550;
+  --white: #f0ece4;
+  --grey: #7a8090;
+  --grey-light: #4a5060;
+  --danger: #c0392b;
+  --success: #27ae60;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background: var(--charcoal);
+  color: var(--white);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  height: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Saira Condensed', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+button {
+  cursor: pointer;
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--charcoal); }
+::-webkit-scrollbar-thumb { background: var(--charcoal-light); border-radius: 2px; }

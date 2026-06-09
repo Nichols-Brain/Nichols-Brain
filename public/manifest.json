@@ -1,0 +1,16 @@
+{
+  "name": "Nichols Brain",
+  "short_name": "N Brain",
+  "description": "Nichols Plumbing and Heating - engineer assistant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1d20",
+  "theme_color": "#1a1d20",
+  "icons": [
+    {
+      "src": "https://www.nicholsph.com/images/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
